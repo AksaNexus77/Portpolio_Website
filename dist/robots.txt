@@ -1,0 +1,7 @@
+# robots.txt — Akbar Ali portfolio
+User-agent: *
+Allow: /
+
+# Block nothing; this is a single-page portfolio.
+
+Sitemap: https://akbarali.dev/sitemap.xml

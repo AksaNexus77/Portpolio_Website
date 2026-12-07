@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" preserveAspectRatio="none" role="img" aria-label="Akbar Ali — Artificial Intelligence and Machine Learning">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBFAF7"/>
+      <stop offset="1" stop-color="#F2F0EA"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#12130F" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="630" fill="url(#g)"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- agent graph motif, right side -->
+  <g transform="translate(760 315)" fill="none">
+    <path d="M-40 -110 C 40 -110, 60 -20, 110 0" stroke="#B4471F" stroke-opacity=".35" stroke-width="1.6"/>
+    <path d="M-40 0 L 110 0" stroke="#B4471F" stroke-opacity=".35" stroke-width="1.6"/>
+    <path d="M-40 110 C 40 110, 60 20, 110 0" stroke="#B4471F" stroke-opacity=".35" stroke-width="1.6"/>
+    <circle cx="-40" cy="-110" r="9" fill="#FBFAF7" stroke="#C8C4B7" stroke-width="1.6"/>
+    <circle cx="-40" cy="0" r="9" fill="#FBFAF7" stroke="#C8C4B7" stroke-width="1.6"/>
+    <circle cx="-40" cy="110" r="9" fill="#FBFAF7" stroke="#C8C4B7" stroke-width="1.6"/>
+    <circle cx="110" cy="0" r="22" fill="#B4471F"/>
+    <circle cx="110" cy="0" r="7" fill="#FBFAF7"/>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#12130F">
+    <text x="80" y="104" font-size="15" letter-spacing="4.2" fill="#5C5F55">ARTIFICIAL INTELLIGENCE · AWKUM · 2027</text>
+    <text x="76" y="248" font-size="122" letter-spacing="-6" font-weight="400">Akbar</text>
+    <text x="76" y="352" font-size="122" letter-spacing="-6" font-style="italic" fill="#B4471F">Ali</text>
+    <line x1="80" y1="398" x2="520" y2="398" stroke="#C8C4B7" stroke-width="1"/>
+    <text x="80" y="440" font-size="21" fill="#34362E">Machine learning systems, built end to end.</text>
+    <text x="80" y="474" font-size="17" fill="#5C5F55">Multi-agent AI · Applied ML · ML systems engineering</text>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2.4" fill="#7A7D72">
+    <text x="80" y="548">github.com/AksaNexus77</text>
+    <text x="360" y="548">linkedin.com/in/aksanexus7</text>
+    <text x="700" y="548">akbaralillc02@gmail.com</text>
+  </g>
+</svg>

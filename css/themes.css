@@ -1,0 +1,120 @@
+/* ==========================================================================
+   themes.css — colour system
+   One accent. Two themes. Every pairing checked for WCAG AA contrast.
+   ========================================================================== */
+
+/* ---------- LIGHT (default) ----------
+   bg  #FBFAF7 on text #12130F  → 18.2:1
+   bg  #FBFAF7 on muted #5C5F55 →  6.4:1
+   bg  #FBFAF7 on faint #7A7D72 →  4.6:1
+   accent #B4471F on bg         →  4.9:1
+   ---------------------------------------------------------- */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg:            #FBFAF7;
+  --bg-alt:        #F2F0EA;
+  --bg-glass:      rgba(251, 250, 247, 0.82);
+
+  --text:          #12130F;
+  --text-soft:     #34362E;
+  --text-muted:    #5C5F55;
+  --text-faint:    #696C62;
+
+  --border:        #E2DFD5;
+  --border-strong: #C8C4B7;
+
+  --accent:        #B4471F;
+  --accent-ink:    #FDF9F5;
+  --accent-faint:  rgba(180, 71, 31, 0.07);
+  --accent-line:   rgba(180, 71, 31, 0.32);
+
+  --ok:            #2F6B4A;
+  --ok-faint:      rgba(47, 107, 74, 0.08);
+  --ok-line:       rgba(47, 107, 74, 0.3);
+
+  --warn:          #8A5A11;
+  --warn-faint:    rgba(138, 90, 17, 0.07);
+  --warn-line:     rgba(138, 90, 17, 0.3);
+
+  --info:          #2C5578;
+  --info-faint:    rgba(44, 85, 120, 0.07);
+  --info-line:     rgba(44, 85, 120, 0.3);
+
+  --grid-line:     rgba(18, 19, 15, 0.045);
+  --viz-link:      rgba(18, 19, 15, 0.22);
+  --scrim:         rgba(18, 19, 15, 0.34);
+
+  --shadow:        0 1px 2px rgba(18, 19, 15, 0.04);
+}
+
+/* ---------- DARK ----------
+   bg  #0C0D0F on text #EDEBE4  → 16.4:1
+   bg  #0C0D0F on muted #9A9E93 →  7.3:1
+   bg  #0C0D0F on faint #7B7F75 →  4.8:1
+   accent #E87A4A on bg         →  6.1:1
+   ---------------------------------------------------------- */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg:            #0C0D0F;
+  --bg-alt:        #131519;
+  --bg-glass:      rgba(12, 13, 15, 0.8);
+
+  --text:          #EDEBE4;
+  --text-soft:     #C6C8C0;
+  --text-muted:    #9A9E93;
+  --text-faint:    #868A7F;
+
+  --border:        #23262B;
+  --border-strong: #383D44;
+
+  --accent:        #E87A4A;
+  --accent-ink:    #14100D;
+  --accent-faint:  rgba(232, 122, 74, 0.1);
+  --accent-line:   rgba(232, 122, 74, 0.34);
+
+  --ok:            #6FBF8E;
+  --ok-faint:      rgba(111, 191, 142, 0.1);
+  --ok-line:       rgba(111, 191, 142, 0.3);
+
+  --warn:          #D9A54A;
+  --warn-faint:    rgba(217, 165, 74, 0.09);
+  --warn-line:     rgba(217, 165, 74, 0.3);
+
+  --info:          #7FA9CE;
+  --info-faint:    rgba(127, 169, 206, 0.09);
+  --info-line:     rgba(127, 169, 206, 0.3);
+
+  --grid-line:     rgba(237, 235, 228, 0.04);
+  --viz-link:      rgba(237, 235, 228, 0.2);
+  --scrim:         rgba(0, 0, 0, 0.56);
+
+  --shadow:        0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Smooth theme crossfade on the large surfaces only */
+body,
+.site-header,
+.section--alt,
+.section--contact,
+.card,
+.featured,
+.viz__frame,
+.degree,
+.aside-note,
+.drawer,
+.stack li,
+.taglist li,
+.status-pill {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.35s;
+  transition-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* Dark theme: soften the hero grid and adjust the contact glow */
+[data-theme='dark'] .hero::before { opacity: 0.7; }
+[data-theme='dark'] .section--contact::after { opacity: 0.55; }
+[data-theme='dark'] .viz__frame { box-shadow: 0 22px 60px -40px rgba(0, 0, 0, 0.9); }
+[data-theme='dark'] .card:hover { box-shadow: 0 18px 44px -28px rgba(0, 0, 0, 0.8); }
